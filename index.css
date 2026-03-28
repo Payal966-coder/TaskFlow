@@ -1,0 +1,71 @@
+:root {
+  --primary: #6366f1;
+  --bg: #f8fafc;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #1e293b;
+  background-color: var(--bg);
+}
+
+/* Sidebar Styling */
+.sidebar .nav-link {
+  color: #64748b;
+  font-weight: 500;
+  transition: 0.2s;
+}
+.sidebar .nav-link:hover, .sidebar .nav-link.active {
+  background-color: #f1f5f9 !important;
+  color: var(--primary) !important;
+}
+
+/* Premium Cards */
+.note-card {
+  background: white;
+  border-radius: 24px !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid #edf2f7 !important;
+}
+.note-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.04) !important;
+}
+
+/* Priority Pills */
+.priority-badge {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: 100px;
+  letter-spacing: 0.5px;
+}
+.badge-low { background: #e0f2fe; color: #0369a1; }
+.badge-medium { background: #fef3c7; color: #b45309; }
+.badge-high { background: #fee2e2; color: #b91c1c; }
+
+/* Mobile Floating Button */
+.floating-btn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 60px;
+  height: 60px;
+  z-index: 1000;
+  box-shadow: 0 10px 25px rgba(99, 102, 241, 0.4) !important;
+}
+.stat-card.border-bottom {
+  border-bottom: none !important;
+}
+
+/* Also, ensure utility classes from HTML aren't overriding this */
+.border-warning,
+.border-success,
+.border-primary {
+  border: none !important;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-thumb { background: #e2e8f0; border-radius: 10px; }
